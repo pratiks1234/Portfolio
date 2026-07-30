@@ -1,0 +1,254 @@
+<!-- views/index.ejs -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pratik Shetty | Data Science Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Pratik Shetty</h1>
+    <p>MS in Data Science @ George Washington University | Machine Learning | Python | SQL</p>
+    <div class="contact-links">
+      <a href="mailto:pratikshetty633@gmail.com">Email</a>
+      <span class="sep">&middot;</span>
+      <a href="https://www.linkedin.com/in/pratik-shetty-3b493123b/" target="_blank" rel="noopener">LinkedIn</a>
+      <span class="sep">&middot;</span>
+      <a href="https://github.com/pratiks1234" target="_blank" rel="noopener">GitHub</a>
+      <span class="sep">&middot;</span>
+      <span>Arlington, VA</span>
+    </div>
+    <p class="open-badge">Open to Summer &amp; Fall 2026 internships</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="fade-in" id="about">
+    <h2>About Me</h2>
+    <div class="content-card">
+      <p>
+        I'm a Data Science graduate student at The George Washington University, building on a B.Tech in Computer
+        Engineering with Honors in Artificial Intelligence &amp; Machine Learning. I've published IEEE research on
+        disaster prediction and built end-to-end ML projects spanning classical models, deep learning, and explainable
+        AI. I'm focused on practical problem-solving, and I aspire to work as an ML Engineer contributing to
+        real-world solutions.
+      </p>
+    </div>
+  </section>
+
+  <section class="fade-in" id="projects">
+    <h2>Projects</h2>
+
+    <!-- Project 1: Disaster Prediction -->
+    <div class="project">
+      <h3>Integrated Disaster Prediction System</h3>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">Machine Learning</span>
+        <span class="tag">Random Forest</span>
+        <span class="tag">SVM</span>
+        <span class="tag">XGBoost</span>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat"><span class="stat-value">93.64%</span><span class="stat-label">Flood accuracy</span></div>
+        <div class="stat"><span class="stat-value">0.75</span><span class="stat-label">Earthquake R&sup2;</span></div>
+        <div class="stat"><span class="stat-value">87%</span><span class="stat-label">Flood F1-score</span></div>
+      </div>
+
+      <img src="/images/disaster-prediction-results.png" alt="Bar charts showing earthquake regression metrics (MSE, RMSE, MAE, R-squared) and flood classification metrics (accuracy, precision, recall, F1-score)" class="project-img" />
+
+      <ul>
+        <li>Developed an ensemble pipeline to forecast earthquakes, floods, and cyclones for early alerts.</li>
+        <li>Optimized a Random Forest model for earthquake magnitude prediction with RandomizedSearchCV, achieving MAE 14.5%, RMSE 19.8%, and R&sup2; 0.75.</li>
+        <li>Built a Voting Classifier ensemble (XGBoost, Random Forest, KNN, Decision Tree) for flood classification, reaching 93.64% accuracy, 89% precision, 85% recall, and an 87% F1-score.</li>
+        <li>Presented results at the 19th Aavishkar Research Convention (Mumbai-based competition).</li>
+      </ul>
+      <a href="https://github.com/pratiks1234" target="_blank" rel="noopener">GitHub Repo</a>
+    </div>
+
+    <!-- Project 2: Resumine -->
+    <div class="project">
+      <h3>Resumine &mdash; AI Tool for Smart Resume Shortlisting</h3>
+      <p class="meta">Jan &ndash; Apr 2024</p>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">Flask</span>
+        <span class="tag">NLP</span>
+        <span class="tag">TF&ndash;IDF</span>
+        <span class="tag">Cosine Similarity</span>
+      </div>
+
+      <img src="/images/resumine-app.png" alt="Resumine app showing ranked resumes by similarity percentage against a job description" class="project-img" />
+
+      <ul>
+        <li>Built an application enabling employers to input job descriptions and upload resumes for smart shortlisting.</li>
+        <li>Used TF&ndash;IDF vectorization and cosine similarity to match resumes with job descriptions and automate candidate evaluation.</li>
+      </ul>
+      <a href="https://github.com/pratiks1234" target="_blank" rel="noopener">GitHub Repo</a>
+    </div>
+
+    <!-- Project 3: ICU Mortality -->
+    <div class="project">
+      <h3>Explainable ICU Mortality Risk Prediction</h3>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">XGBoost</span>
+        <span class="tag">SHAP</span>
+        <span class="tag">Streamlit</span>
+      </div>
+
+      <img src="/images/icu-mortality-output.png" alt="Streamlit app showing predicted ICU mortality risk, risk category, and entered clinical features" class="project-img" />
+
+      <ul>
+        <li>Developed an end-to-end ML pipeline using first-24-hour ICU vitals and lab measurements for hospital mortality prediction.</li>
+        <li>Deployed a Streamlit app with risk prediction, threshold-based categorization, and SHAP-based model explanations.</li>
+      </ul>
+      <a href="https://github.com/pratiks1234" target="_blank" rel="noopener">GitHub Repo</a>
+      <!-- Once deployed: <a href="https://your-app.streamlit.app" target="_blank" rel="noopener">Live Demo</a> -->
+    </div>
+
+    <!-- Project 4: GAN Face Detection -->
+    <div class="project">
+      <h3>Real vs Fake Face Detection using GANs</h3>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">PyTorch</span>
+        <span class="tag">Streamlit</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">Matplotlib</span>
+      </div>
+
+      <img src="/images/gan-comparison.png" alt="Streamlit dashboard showing a grid of generated faces from the WGAN-GP model" class="project-img" />
+
+      <ul>
+        <li>Built a comparative deep learning project on DCGAN, WGAN-GP, and ProGAN for face image generation, with FID-based evaluation and training stability analysis.</li>
+        <li>Built a Streamlit dashboard for model visualization, training-curve analysis, generated image comparison, and live inference from trained checkpoints.</li>
+      </ul>
+      <a href="https://github.com/pratiks1234" target="_blank" rel="noopener">GitHub Repo</a>
+    </div>
+  </section>
+
+  <section class="fade-in" id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skills-card">
+        <h4>Programming</h4>
+        <p>Python, Java, C</p>
+      </div>
+      <div class="skills-card">
+        <h4>Databases</h4>
+        <p>MySQL, MongoDB</p>
+      </div>
+      <div class="skills-card">
+        <h4>Web Development</h4>
+        <p>HTML, CSS, JavaScript, Flask, Streamlit</p>
+      </div>
+      <div class="skills-card">
+        <h4>Data Science</h4>
+        <p>Machine Learning, Deep Learning, EDA, NLP, Tableau, Excel, SHAP, Scikit-learn, PyTorch</p>
+      </div>
+      <div class="skills-card">
+        <h4>Certifications</h4>
+        <p>AWS Academy Cloud Foundations, Intro to Machine Learning (NPTEL, IIT Madras), Data Analytics &amp; Visualization (Tata Group)</p>
+      </div>
+      <div class="skills-card">
+        <h4>Languages</h4>
+        <p>English (Fluent), Hindi (Fluent)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="fade-in" id="experience">
+    <h2>Experience</h2>
+
+    <div class="exp-item">
+      <h3>Data Science Intern &mdash; YBI Foundation</h3>
+      <p class="meta">Sept &ndash; Nov 2023</p>
+      <ul>
+        <li>Built classification and predictive models in Python to analyze data and improve outcome forecasting.</li>
+        <li>Collaborated with senior scientists to refine model architectures, tune hyperparameters, and evaluate performance using cross-validation metrics.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="fade-in" id="publications">
+    <h2>Publications</h2>
+    <div class="pub-item">
+      <strong>Advancements in Disaster Prediction: A Systematic Review of Earthquake, Flood, and Cyclone Forecasting Techniques</strong>
+      <p class="meta">IEEE &middot; Dec 2024</p>
+      <p>Comprehensive review of ML/DL techniques for disaster prediction, covering models like ConvLSTM and hybrid CNN-LSTM, and emerging solutions including federated learning.</p>
+    </div>
+    <div class="pub-item">
+      <strong>Enhancing Disaster Preparedness: An ML-Based Approach to Predict Earthquakes and Floods</strong>
+      <p class="meta">APORTES Journal &middot; Jun 2025</p>
+      <p>Optimized a Random Forest model for earthquake prediction (MAE 14.5%, RMSE 19.8%, R&sup2; 0.75) and a Voting Classifier ensemble for flood classification (93.64% accuracy).</p>
+    </div>
+  </section>
+
+  <section class="fade-in" id="education">
+    <h2>Education</h2>
+    <div class="exp-item">
+      <h3>M.S., Data Science &mdash; The George Washington University</h3>
+      <p class="meta">Washington, D.C. &middot; Expected May 2027</p>
+      <p>Coursework: Data Warehousing, Data Mining, Deep Learning, Data Visualization</p>
+    </div>
+    <div class="exp-item">
+      <h3>B.Tech., Computer Engineering (Honors in AI &amp; ML) &mdash; K.J. Somaiya Institute of Technology</h3>
+      <p class="meta">Mumbai, Maharashtra &middot; June 2025 &middot; GPA: 8.69/10</p>
+    </div>
+  </section>
+
+  <section class="fade-in" id="contact">
+    <h2>Resume &amp; Contact</h2>
+    <div class="content-card">
+      <p><a href="/resume.pdf">Download My Resume (PDF)</a></p>
+      <p>
+        Email: <a href="mailto:pratikshetty633@gmail.com">pratikshetty633@gmail.com</a> |
+        GitHub: <a href="https://github.com/pratiks1234" target="_blank" rel="noopener">github.com/pratiks1234</a> |
+        LinkedIn: <a href="https://www.linkedin.com/in/pratik-shetty-3b493123b/" target="_blank" rel="noopener">linkedin.com/pratik-shetty</a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Pratik Shetty. Built with passion and Python.</p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.fade-in').forEach((el, i) => {
+      setTimeout(() => el.style.opacity = 1, i * 300);
+    });
+
+    // Highlight the nav link for the section currently in view
+    const navLinks = document.querySelectorAll('nav a');
+    const sections = [...navLinks].map(link => document.querySelector(link.getAttribute('href')));
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = '#' + entry.target.id;
+          navLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+
+    sections.forEach(section => {
+      if (section) observer.observe(section);
+    });
+  </script>
+</body>
+</html>
